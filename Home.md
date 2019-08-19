@@ -1,6 +1,11 @@
 # Welcome to the jay-portfolio wiki!
+This page will hold more information about the internal workings of my portfolio website. 
 
-### Note: deploying to prod
-cd into the directory where the NGINX pages are loaded: `cd /var/www/html/`
-then run this command:
-`sudo cp -r ~/apps/jay-portfolio/public/* .`
+## Managing content via Contentful
+Content is automatically managed by Contentful. To reflect the changes made to the CMS, we need to restart the gatsby service to pull the latest information from Contentful:
+`gatsby serve`
+
+## Deployment to production
+* Move to the directory where the NGINX pages are loaded: `cd /var/www/html/`
+* Remove existing files: `sudo rm -rf ./*` 
+* Copy the files from the public folder to the current directory: `sudo cp -r ~/apps/jay-portfolio/public/* .`
