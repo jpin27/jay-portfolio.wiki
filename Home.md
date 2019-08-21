@@ -9,3 +9,8 @@ Content is automatically managed by Contentful. To reflect the changes made to t
 * Move to the directory where the NGINX pages are loaded: `cd /var/www/html/`
 * Remove existing files: `sudo rm -rf ./*` 
 * Copy the files from the public folder to the current directory: `sudo cp -r ~/apps/jay-portfolio/public/* .`
+
+Here is all of it in one fancy command:
+```
+cd /var/www/html/ && sudo rm -rf ./* && sudo cp -r ~/apps/jay-portfolio/public/* .
+```
